@@ -1,0 +1,13 @@
+{
+  "purpose": "purchase",
+  "sales_price": 300000,
+  "appraised_value": 305000,
+  "principal": 285000,
+  "annual_rate": 6.5,
+  "term_months": 360,
+  "first_payment_date": "2027-01-01",
+  "servicer": {
+    "termination_date": "2038-03-01",
+    "last_premium_charged_date": "2038-04-01"
+  }
+}
